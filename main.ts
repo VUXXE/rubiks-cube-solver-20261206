@@ -178,7 +178,7 @@ const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const ids = readdirSync(inputDir).sort();
 const cubes = ids.map((id) => parseFacelets(readFileSync(join(inputDir, id, 'cube.txt'), 'utf8')));
 
-const WORK_BUDGET = 72000000;
+const WORK_BUDGET = 105000000;
 for (let start = 0; start < cubes.length; start += 16) {
   const count = Math.min(16, cubes.length - start);
   for (let k = 0; k < count; k++) {
